@@ -10,7 +10,7 @@ Welcome to the tutorial on how to use the app. Here, you will find explanations 
 <a name="requirements"/>
 
 ## Requirements 
-You will need an Android phone (this app cannot run on iOS) that supports Bluetooth and Location/GPS. 
+You will need an **Android phone** (this app cannot run on iOS) that supports **Bluetooth** and **Location/GPS**. 
 
 <a name="on-startup"/>
 
