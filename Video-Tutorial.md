@@ -44,7 +44,7 @@ Side Note: In rare circumstances, location needs to be refreshed on phone. In th
 
 <img align="left" src="https://user-images.githubusercontent.com/46125838/82761565-c7795500-9e3e-11ea-9e6b-d9d2d1b5400e.gif"/>
 
-You can refresh the list of Bluetooth devices by **swiping down**. If a nearby device was initially undetected and is not on the list, it would appear after the refresh. 
+You can refresh the list of Bluetooth devices by **swiping down** on the list. If a nearby device was initially undetected and is not on the list, it would appear after the refresh. 
 
 Your location is automatically labeled as the **Origin**. You can select and change your **Destination** by clicking a place on the map, or by searching for a place on the toolbar. The **route** is drawn on map in solid red line. 
 
@@ -62,7 +62,7 @@ Side Note: The app only supports destinations reasonably close to the origin bec
 
 This video has been fast forwarded to appear that user is moving faster. Location of the user is indicated on map by the blue dot. 
 
-You can move the map around and change its zoom. However, at any time you move, the **map** automatically **adjusts to center your new location** and returns to **default zoom** level.
+You can move the map around and change its zoom. However, at any time you move, the **map** automatically **adjusts to center your new location** and **returns to default zoom** level.
 
 You can reference the map for directions. However, if you are wearing Naviglass glasses, the glasses would show you the route and the view around you. 
 
