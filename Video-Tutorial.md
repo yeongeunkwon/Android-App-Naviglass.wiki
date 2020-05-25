@@ -46,7 +46,7 @@ Side Note: In rare circumstances, location needs to be refreshed on phone. In th
 
 You can refresh the list of Bluetooth devices by **swiping down** on the list. If a nearby device was initially undetected and is not on the list, it would appear after the refresh. 
 
-Your location is automatically labeled as the **Origin**. You can select and change your **Destination** by clicking a place on the map, or by searching for a place on the toolbar. The **route** is drawn on map in solid red line. 
+Your location is automatically labeled as the **Origin**. You can select and change your **Destination** by **clicking on a place** on the map, or by searching for a place on the **Google Maps toolbar**. The **route** is drawn on map in solid red line. 
 
 After selecting final destination, you would click button **SET DESTINATION** on bottom left. This button signals the app to **send information** about destination and route **to Raspberry Pi** via Bluetooth. 
 
