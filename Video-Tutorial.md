@@ -22,9 +22,9 @@ Side Note: app has a bug where if you change orientation of the phone, it restar
 
 <img align="left" src="https://user-images.githubusercontent.com/46125838/82761361-59805e00-9e3d-11ea-871a-9328c64b106c.gif"/>
 
-If **Bluetooth** is turned **OFF**, the app asks for permission to turn it on. 
+If **Bluetooth** is turned **OFF**, the app requests **permission to turn ON**. 
 
-The app asks for permission to access phone **Location/GPS**. If Location is turned **OFF**, app sends a notification: "_Location is disabled. App requires location access_". 
+The app requests permission to access phone **Location/GPS**. If Location is turned **OFF**, app sends a notification: "_Location is disabled. App requires location access_". 
 
 If you **click on a device** from the **list** of Bluetooth devices, a **map** (powered by Google Maps) occupies full-screen. In the video, it's a world map at first, because app does not know your phone's whereabouts. After you manually turn on Location on Settings, your location is positioned on the center of the map. 
 
