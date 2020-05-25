@@ -1,16 +1,10 @@
 Welcome to the tutorial on how to use the app. Here, you will find explanations of functionality and design, with video demonstrations. 
 
 ## Table of Contents
-1. [Requirements](#requirements)
 1. [On Startup](#on-startup)
 1. [Selecting Origin and Destination](#selecting-origin-destination)
 1. [Moving to Destination](#traveling-to-destination)
 1. [Running on Device that doesn't support Bluetooth](#running-no-bluetooth)
-
-<a name="requirements"/>
-
-## Requirements 
-You will need an **Android phone** (this app cannot run on iOS) that supports **Bluetooth** and **Location/GPS**. 
 
 <a name="on-startup"/>
 
