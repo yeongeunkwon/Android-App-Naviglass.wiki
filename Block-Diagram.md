@@ -1,0 +1,1 @@
+![naviglass block diagram](https://user-images.githubusercontent.com/46125838/83068843-4aebae00-a0ac-11ea-8e02-6ba6ddbac615.png)
