@@ -68,6 +68,6 @@ You can reference the map for directions. However, if you are wearing Naviglass 
 
 <img align="left" src="https://user-images.githubusercontent.com/46125838/82762059-27252f80-9e42-11ea-9fa9-f77df8e58554.png"/>
 
-If the app is started on a device that does not have Bluetooth functionality, it will close itself and send a notification: "_Bluetooth is not available in this device. Terminating application_". This is because the app requires Bluetooth connection to communicate with the Pi. 
+If the app is started on a device that does not have Bluetooth functionality, it will close itself and send a notification: "_Bluetooth is not available in this device. Terminating application_". This is because the app requires Bluetooth connection to communicate with the Pi. The app would terminate itself and send a similar notification if the user was to deny the app's request to turn on Bluetooth after startup. 
 
 <br clear="left"/>
