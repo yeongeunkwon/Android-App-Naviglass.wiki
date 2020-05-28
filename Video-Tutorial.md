@@ -1,6 +1,6 @@
 Welcome to the tutorial on how to use the app. Here, you will find explanations of functionality and design, with video demonstrations. 
 
-## Table of Contents
+## Contents
 1. [On Startup](#on-startup)
 1. [Selecting Origin and Destination](#selecting-origin-destination)
 1. [Moving to Destination](#traveling-to-destination)
